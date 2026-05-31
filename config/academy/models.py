@@ -7,6 +7,9 @@ class Course(models.Model):
     def __str__(self):
         return self.name
 
+    class Meta:
+        ordering = ['-pk']
+
 
 class Student(models.Model):
     first_name = models.CharField(max_length=50)
